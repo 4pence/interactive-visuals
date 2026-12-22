@@ -1,0 +1,10 @@
+{
+  "description": "Explore an annotated overview of a general low-voltage switchboard, with clear explanations of its components and functions for learners and electrical professionals.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
