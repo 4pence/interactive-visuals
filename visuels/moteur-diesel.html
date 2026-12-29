@@ -29,6 +29,8 @@ header{background:var(--rouge);color:#fff}
 header .w{display:grid;grid-template-columns:minmax(0,auto) minmax(0,52ch);gap:8px 48px;align-items:end;justify-content:space-between;padding-block:20px 18px}
 h1{font-size:clamp(34px,4.6vw,56px);line-height:1;font-weight:700;letter-spacing:-.01em;text-wrap:balance}
 header p{font-size:17px;line-height:1.4}
+header .retour{grid-column:1/-1;justify-self:start;display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-block:-10px -4px;color:#fff;font-weight:600;text-decoration:none}
+header .retour:hover{text-decoration:underline}header .retour:focus-visible{outline-color:#fff}
 .app{display:grid;grid-template-columns:minmax(0,1fr) 372px;gap:16px;padding-block:16px 40px;align-items:start}
 .onglets{display:flex;gap:4px;grid-column:1/-1;flex-wrap:wrap}
 .onglets button{min-height:46px;padding:0 18px;font-weight:600;border-radius:8px;border:1px solid var(--trait);background:var(--carte)}
@@ -139,7 +141,7 @@ h2.t{font-size:clamp(30px,3vw,40px);line-height:1.05;font-weight:700}
 @media print{.barre,.outils,.zoom,.onglets{display:none}}</style>
 </head>
 <body>
-<header><div class="w"><h1>Le moteur diesel, de&nbsp;l’intérieur</h1><p>Un quatre cylindres turbo à rampe commune. Lancez le cycle, puis touchez un repère ou une pièce pour ouvrir sa fiche.</p></div></header>
+<header><div class="w"><a class="retour" href="../index.html"><span aria-hidden="true">←</span> Retour à l’accueil</a><h1>Le moteur diesel, de&nbsp;l’intérieur</h1><p>Un quatre cylindres turbo à rampe commune. Lancez le cycle, puis touchez un repère ou une pièce pour ouvrir sa fiche.</p></div></header>
 <main>
 <div class="w app">
   <div class="onglets" role="tablist" aria-label="Vues du moteur" id="onglets"></div>

@@ -202,6 +202,11 @@ export default function App() {
   const tab = (v: "cut" | "schema", icon: IconName, label: string) => <button type="button" onClick={() => chooseView(v)} aria-pressed={view === v} className={`flex min-h-11 items-center gap-2 rounded-lg px-3.5 text-sm font-semibold transition-colors ${view === v ? "bg-white text-[#194faa] shadow-[0_1px_3px_#172c4622]" : "text-[#465770] hover:text-[#194faa]"}`}><Icon name={icon} size={17}/>{label}</button>;
   return <div className="min-h-screen bg-[#f3f6fb] text-[#15253e]">
     <header className="border-b border-[#dce4ef] bg-white">
+      <div className="border-b border-[#dce4ef] bg-[#f6f8fc]">
+        <div className="mx-auto max-w-[1512px] px-5 sm:px-9 xl:px-14">
+          <a href="../index.html" className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-[#194faa] hover:underline"><span aria-hidden="true">←</span> Retour à l’accueil</a>
+        </div>
+      </div>
       <div className="mx-auto flex min-h-[68px] max-w-[1512px] flex-wrap items-center justify-between gap-x-6 gap-y-1 px-5 sm:px-9 xl:px-14">
         <a href="#" className="flex min-h-11 items-center gap-3 no-underline">
           <span className="grid size-9 place-items-center rounded-[10px] bg-[#1b55bf] text-white"><Icon name="bolt" size={21}/></span>

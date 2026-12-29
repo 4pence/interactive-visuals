@@ -2,14 +2,14 @@
 
 Des visuels interactifs créés avec Figma ou d'autres outils, publiés sous forme de pages web.
 
-| Visuel | Page |
-| --- | --- |
-| Le TGBT, de l'intérieur | [`visuels/tgbt.html`](visuels/tgbt.html) |
-| Le moteur diesel, de l'intérieur | [`visuels/moteur-diesel.html`](visuels/moteur-diesel.html) |
+| Catégorie | Visuel | Page |
+| --- | --- | --- |
+| Électricité | Le TGBT, de l'intérieur | [`visuels/tgbt.html`](visuels/tgbt.html) |
+| Mécanique | Le moteur diesel, de l'intérieur | [`visuels/moteur-diesel.html`](visuels/moteur-diesel.html) |
 
 ## Organisation
 
-- `index.html` : page d'accueil, avec un lien vers chaque visuel
+- `index.html` : page d'accueil, avec un lien vers chaque visuel, rangé par catégorie
 - `visuels/` : les pages HTML publiées, une par visuel
 - `sources/` : les projets exportés de Figma Make, pour les modifier plus tard
 - `outils/convertir.sh` : transforme un projet Figma Make en page HTML
@@ -24,7 +24,7 @@ Des visuels interactifs créés avec Figma ou d'autres outils, publiés sous for
 
 **Page HTML déjà prête** : la déposer dans `visuels/`.
 
-Dans les deux cas, ajouter ensuite le visuel à la liste de `index.html`.
+Dans les deux cas, ajouter ensuite le visuel dans sa catégorie, dans `index.html` et dans le tableau ci-dessus. Vérifier aussi que la page a un lien « Retour à l'accueil » (`../index.html`) en haut.
 
 ## Publier avec GitHub Pages
 
