@@ -5,6 +5,7 @@ Des visuels interactifs créés avec Figma ou d'autres outils, publiés sous for
 | Visuel | Page |
 | --- | --- |
 | Le TGBT, de l'intérieur | [`visuels/tgbt.html`](visuels/tgbt.html) |
+| Le moteur diesel, de l'intérieur | [`visuels/moteur-diesel.html`](visuels/moteur-diesel.html) |
 
 ## Organisation
 
