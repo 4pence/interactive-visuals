@@ -6,9 +6,9 @@ Une demande courte suffit, par exemple « Crée un visuel sur la pompe à chaleu
 
 ## Repères
 
-- `index.html` : accueil du site, une carte par visuel.
+- `index.html` : accueil du site, une carte par visuel, rangée par catégorie.
 - `visuels/` : les pages publiées, une par visuel.
-- `sources/` et `outils/convertir.sh` : réservés aux exports Figma Make. Ne pas s'en servir pour un visuel créé directement en HTML.
+- `sources/` et `outils/convertir.sh` : réservés aux exports Figma Make. Ne pas s'en servir pour un visuel créé directement en HTML. À l'inverse, `visuels/tgbt.html` est généré : modifier `sources/tgbt/`, puis lancer `./outils/convertir.sh tgbt`, jamais la page directement.
 - Site en ligne : https://4pence.github.io/interactive-visuals/. Il se met à jour après une fusion dans `main`.
 
 **Référence de qualité :** `visuels/moteur-diesel.html`. S'en inspirer pour le niveau de détail, les fonctions et la finition. Ne pas recopier son style ni ses couleurs : chaque visuel tire les siens de son sujet. Ne pas recopier non plus sa forme quand le sujet n'est pas un objet (voir la section 3).
@@ -99,7 +99,11 @@ Ces attentes valent pour tous les types. « Élément » désigne une pièce, un
 - Lisible du téléphone (340 px) au grand écran, en thème clair et sombre, sans défilement horizontal de la page.
 - Textes d'au moins 13 px à l'écran, y compris dans le dessin. Sur petit écran, garder les numéros ou les dates et retirer les noms plutôt que de les réduire.
 - Utilisable au clavier, avec un focus visible et des libellés pour les lecteurs d'écran.
-- Ajouter le visuel à la liste de `index.html` **et** au tableau de `README.md`.
+- **Lien « Retour à l'accueil » en haut de chaque visuel**, vers `../index.html`, visible sans défiler, sur ordinateur et mobile. Il reprend le style du visuel et mesure au moins 44 px de haut.
+- **Ranger le visuel dans une catégorie**, dans `index.html` (une `<section>` par catégorie) **et** dans le tableau de `README.md`, avec le même nom.
+  - Catégories actuelles : Électricité, Mécanique. Réutiliser une catégorie existante si elle convient. Sinon, en créer une, avec un nom court et général (Économie, Histoire, Biologie…), et l'ajouter à cette liste.
+  - Classer les catégories par ordre alphabétique. Pas de catégorie vide.
+  - Les fichiers restent tous dans `visuels/`, sans sous-dossier, pour que les adresses déjà partagées continuent de marcher.
 - Ne pas modifier les autres visuels sans demande.
 
 ## 6. Vérifier avant de livrer
@@ -113,7 +117,7 @@ Tester le fichier final avec Playwright, réseau coupé, à 1360, 768, 390 et 34
 - [ ] Aucune erreur JavaScript, aucune requête réseau.
 - [ ] Aucun texte coupé ou trop petit, aucun chevauchement, aucun trait mal placé.
 - [ ] Les captures de **toutes** les vues ont été regardées, sur ordinateur et mobile, en clair et en sombre, à plusieurs moments de l'animation.
-- [ ] La carte de `index.html` ouvre bien le visuel.
+- [ ] La carte de `index.html`, dans la bonne catégorie, ouvre bien le visuel, et « Retour à l'accueil » ramène à `index.html`.
 
 Corriger, puis refaire les contrôles concernés. Un test automatique ne remplace pas le regard sur les captures. Dire franchement ce qui n'a pas pu être testé.
 
